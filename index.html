@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fusion Tiles: Power Merge</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" href="fav.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+  <h2>🔥 Fusion Tiles: Power Merge</h2>
+
+  <div class="top">
+    <div class="box">Score<br><span id="score">0</span></div>
+    <div class="box">Best<br><span id="best">0</span></div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <button class="restart" onclick="start()">Restart</button>
+  <button class="pause" onclick="togglePause()">Pause</button>
+</div>
+
+<div class="overlay" id="tutorial">
+  <div class="modal">
+    <h3>How to Play</h3>
+    <p>Swipe / Arrow keys<br>Merge tiles<br>💣 Bomb clears neighbors</p>
+    <button onclick="closeTutorial()">Start</button>
+  </div>
+</div>
+
+<div class="overlay hidden" id="gameover">
+  <div class="modal">
+    <h3>Game Over</h3>
+    <p>Score: <b id="finalScore"></b></p>
+    <button onclick="start()">Play Again</button>
+  </div>
+</div>
+
+<div class="overlay hidden" id="pauseScreen">
+  <div class="modal">
+    <h3>⏸ Paused</h3>
+    <button onclick="togglePause()">Resume</button>
+  </div>
+</div>
+
+<script src="https://sdk.crazygames.com/CrazyGames.html5.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
